@@ -2,6 +2,7 @@
 
 Read `HANDOFF.md` first. It covers the formulas, save layouts, game modes, data sources and open work.
 
+- **Branches:** work directly on `main` and push to `main`. No feature or `claude/...` branches: the owner's choice (2026-12-15). Pushing to `main` rebuilds the GitHub Pages site; undo with a revert.
 - Build: `python3 build.py .` → `planner.html`. Never hand-edit `planner.html`; edit `template.html`, `logic.js`, `endgame.js` or `saveparse.js` instead.
 - Test after every change: `node tests/e2e.js && node tests/drag.js && node tests/gs1ui.js && node tests/ddui.js && node tests/ddgear.js && node tests/monsters.js && node tests/userimp.js`. Each should end with `errors []`. `userimp` should print 5 "match the game" lines.
 - `template.html` starts with its own doctype, charset and viewport tags: GitHub Pages serves it as-is.
